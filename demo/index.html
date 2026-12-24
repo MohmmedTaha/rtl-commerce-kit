@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RTL Commerce Kit — demo</title>
+<link rel="stylesheet" href="../src/commerce.css">
+<style>
+body{margin:0;background:var(--rk-soft);color:var(--rk-ink)} h1{font-size:clamp(1.7rem,4vw,3rem);margin-block:.6rem}
+header{margin-block-end:2rem}.rk-card .sample{background:#d8e7db;min-block-size:6rem;display:grid;place-items:center;border-radius:.7rem;font-size:2.3rem}
+.rk-search{display:grid;gap:.4rem;flex:1;min-inline-size:min(15rem,100%)} #status{min-block-size:1.5rem}
+</style>
+</head>
+<body><a class="rk-skip" href="#catalog">تجاوز إلى المنتجات</a>
+<main class="rk-shell">
+<header><div class="rk-toolbar"><strong>RTL Commerce Kit</strong><button id="language" class="rk-button rk-button-secondary" type="button">English</button></div>
+<h1 id="heading">مكونات متجر دون تعقيد</h1><p id="intro" class="rk-muted">نموذج تجريبي لواجهة متجر عربية وإنجليزية.</p></header>
+<div class="rk-toolbar"><label class="rk-search"><span id="search-label">البحث عن منتج</span><input id="query" type="search" class="rk-input" placeholder="مثال: قهوة 250" /></label>
+<button class="rk-button" id="open-cart" type="button"></button></div>
+<p id="status" role="status" aria-live="polite"></p>
+<section class="rk-grid" id="catalog" aria-label="المنتجات" tabindex="-1"></section>
+</main>
+<dialog class="rk-drawer" id="cart-dialog" aria-labelledby="cart-heading">
+<div class="rk-toolbar"><h2 id="cart-heading">سلة الشراء</h2><button id="close-cart" type="button" class="rk-button rk-button-secondary">إغلاق</button></div>
+<div id="cart-lines"></div><p id="subtotal" class="rk-price"></p><p class="rk-muted" id="notice">نموذج محلي فقط — لا يتم إرسال طلبات فعلية.</p>
+</dialog>
+<script type="module" src="./app.js"></script>
+</body></html>
