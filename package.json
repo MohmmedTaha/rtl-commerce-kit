@@ -1,0 +1,14 @@
+{
+  "name": "rtl-commerce-kit",
+  "version": "0.1.0",
+  "description": "Dependency-free, bilingual RTL-first commerce interface utilities and components.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "exports": {
+    ".": "./src/commerce.js",
+    "./styles.css": "./src/commerce.css"
+  },
+  "scripts": { "test": "node --test", "demo": "node demo/server.js" },
+  "engines": { "node": ">=20" }
+}
